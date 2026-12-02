@@ -124,7 +124,8 @@
     gap:8px;
     box-shadow: 0 0 15px rgba(0,240,255,0.2);
     transition: all 0.25s ease;
-    text-decoration: none;
+    text-decoration: none !important;
+    border-bottom: none;
 }
 .admin-btn:hover {
     transform: translate(-2px);
