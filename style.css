@@ -139,6 +139,8 @@
 }
 .admin1-btn{
     text-decoration: none;
+    color: #F8F9FA !important;
+
 }
 .creator-badge{
     font-size: 0.75rem;
