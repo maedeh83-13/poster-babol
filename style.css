@@ -135,6 +135,9 @@
 .admin-btn:active {
     transform: scale(0.96);
 }
+.admin1{
+    text-decoration: none;
+}
 .creator-badge{
     font-size: 0.75rem;
     color: var(--text-muted)
